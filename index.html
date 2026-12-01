@@ -34,21 +34,14 @@
           <p>We’ll text you to confirm availability. No deposit required.</p>
       <form class="appointment-form" action="https://formspree.io/f/xeaglynb" method="POST" hidden>
         <div class="grid">
-          <label>Service needed
-            <select name="service" required>
-              <option value="">Choose a service</option>
-              <option value="Lice removal">Lice removal</option>
-              <option value="Lice screening">Lice screening</option>
-            </select>
-          </label>
           <label>Your name
             <input name="name" autocomplete="name" maxlength="100" required>
           </label>
           <label>Mobile number
             <input type="tel" name="phone" autocomplete="tel" maxlength="30" required>
           </label>
-          <label>ZIP code
-            <input name="zip" autocomplete="postal-code" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" title="Enter a five-digit ZIP code" required>
+          <label>Address or neighborhood
+            <input name="address_or_neighborhood" maxlength="200" required>
           </label>
           <label>How many people need to be checked?
             <input type="number" name="people" min="1" step="1" required>
@@ -64,6 +57,9 @@
               <option>Evening</option>
               <option>Any time</option>
             </select>
+          </label>
+          <label class="appointment-notes">Additional information (optional)
+            <textarea name="additional_information" rows="3" maxlength="1000"></textarea>
           </label>
         </div>
         <button class="button primary" type="submit">Request an appointment</button>
