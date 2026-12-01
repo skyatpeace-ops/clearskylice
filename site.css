@@ -40,8 +40,9 @@ h2 { font-size: clamp(1.8rem, 3vw, 2.55rem); }
 .appointment-form { margin-top: 1.15rem; }
 .grid, .price-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .75rem 1rem; }
 .appointment-form label { display: grid; align-content: start; gap: .25rem; font-size: .92rem; font-weight: 650; }
-.appointment-form label:first-child { grid-column: 1 / -1; }
-.appointment-form :is(input, select) { width: 100%; min-width: 0; min-height: 2.7rem; padding: .45rem .55rem; border: 1px solid #708990; border-radius: .35rem; background: white; color: var(--ink); font: inherit; font-size: 1rem; font-weight: 400; }
+.appointment-form .appointment-notes { grid-column: 1 / -1; }
+.appointment-form :is(input, select, textarea) { width: 100%; min-width: 0; min-height: 2.7rem; padding: .45rem .55rem; border: 1px solid #708990; border-radius: .35rem; background: white; color: var(--ink); font: inherit; font-size: 1rem; font-weight: 400; }
+.appointment-form textarea { resize: vertical; }
 .appointment-form button { margin-top: 1rem; }
 .appointment-status:not(:empty) { margin-top: .65rem; }
 .pricing, .about-visit, .about-intro, .follow-up-inner { padding-block: clamp(2rem, 5vw, 4rem); }
